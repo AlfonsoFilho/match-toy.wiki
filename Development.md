@@ -1,5 +1,3 @@
-## Development
-
 ### Run build
 ```sh
 $ npm run build
