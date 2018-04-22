@@ -2,7 +2,7 @@ Welcome to the Match-Toy wiki!
 
 # Table of content
 
-- [Library usage](../Usage)
+- [Library usage](./Usage)
 - [API documentation](../API)
 - [DSL](../DSL)
   - [Literal Pattern](../DSL#literal)
