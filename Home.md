@@ -2,16 +2,17 @@ Welcome to the Match-Toy wiki!
 
 # Table of content
 
-- Library usage
-- API documentation
-- DSL
--- [Literal Pattern](#literal)
--- [Bind Pattern](#bind)
--- [Typed Pattern](#typed)
--- [Wildcard Pattern](#wildcard)
--- [Range Pattern](#range)
--- [List splitting](#rest)
--- [Mapping Pattern](#mapping)
--- [RegExp Pattern](#regexp)
--- [Logical Pattern](#logical-or)
--- [As Pattern](#as)
+- [Library usage](../Usage)
+- [API documentation](../API)
+- [DSL](../DSL)
+  - [Literal Pattern](../DSL#literal)
+  - [Bind Pattern](../DSL#bind)
+  - [Typed Pattern](../DSL#typed)
+  - [Wildcard Pattern](../DSL#wildcard)
+  - [Range Pattern](../DSL#range)
+  - [List splitting](../DSL#rest)
+  - [Mapping Pattern](../DSL#mapping)
+  - [RegExp Pattern](../DSL#regexp)
+  - [Logical Pattern](../DSL#logical-or)
+  - [As Pattern](../DSL#as)
+- [About Pattern Matching](./References-about-Pattern-Matching-and-DSL)
