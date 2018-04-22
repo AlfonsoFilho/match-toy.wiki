@@ -1,4 +1,3 @@
-## References about Pattern Matching and DSL
 - https://en.wikipedia.org/wiki/Domain-specific_language
 - https://en.wikipedia.org/wiki/Pattern_matching
 - https://fsharpforfunandprofit.com/posts/match-expression/
